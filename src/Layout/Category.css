@@ -1,0 +1,92 @@
+.category_outer_main{
+  padding: 0px 0 60px;
+}
+.section_heading h2{
+    font-size: 30px;
+     font-family: var(--font-heading);
+     color: #000000;
+}
+.section_heading p{
+    font-size: 18px;
+     font-family: var(--font-primary);
+     color: #4E4E4E;
+}
+.category_item{
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.category_item_outer{
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: relative;
+}
+.category_text{
+    position: absolute;
+    bottom: 4%;
+    text-align: center;
+    width: 100%;
+}
+.category_text a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 25px;
+     font-family: var(--font-heading);
+}
+.category_inner{
+    padding: 12px 0 0;
+}
+.category_outer_box {
+    display: flex;
+    gap: 10px;
+}
+
+.category_item{
+    flex: 1;
+    height: 410px;
+    transition: 0.5s;
+}
+.category_item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.category_item:hover {
+    flex: 2;
+    transition: 0.5s;
+}
+.rugby-room-inner .category_item_outer{
+    position: relative;
+    overflow: hidden;
+}
+.rugby-room-inner .category_item_outer:hover .category_item{
+       transform: scale(1.1);
+}
+.rugby-room-inner .category_item_outer .category_text{
+     transition: 0.5s;
+}
+.rugby-room-inner .category_item_outer:hover .category_text{
+    transform: translateY(-30px);
+}
+.category_inner.rugby-room-inner .category_item {
+    height: 480px;
+    transition: 0.5s;
+}
+
+@media screen and (max-width: 576px) {
+.section_heading h2 {
+    font-size: 21px;
+}
+.section_heading p {
+    font-size: 14px;
+}
+.category_text a {
+    font-size: 19px;
+}
+.product_slider .swiper {
+    padding: 0 0 34px 0 !important;
+}
+
+}

@@ -1,0 +1,121 @@
+.login-wrapper {
+position: relative;
+}
+
+.login-card {
+  background: #f9f9f9;
+    width: 500px;
+    border-radius: 0;
+    margin: 50px 0;
+     padding: 50px;
+}
+
+.login-title {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    margin-bottom: 28px;
+    color: #000000;
+}
+.login-btn{
+    background: #000000;
+    border-radius: 0;
+    color: #ffffff;
+}
+.login-input {
+  height: 45px;
+  margin-bottom: 15px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+
+.login-options {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.forgot-link {
+    color: #333;
+    text-decoration: underline;
+    font-size: 15px;
+}
+
+.login-btn {
+height: 45px;
+background: #000000 !important;
+border-radius: 0 !important;
+margin-top: 10px;
+}
+.login-btn a{
+color: #ffffff !important;
+text-decoration: none;
+}
+
+.login-card input.form-control{
+    height: 50px;
+    padding: 15px;
+}
+.login-btn:hover {
+  background: #222;
+}
+
+.register-text {
+    font-size: 18px;
+    color: #939393;
+    padding: 71px 0 0px;
+    margin-bottom: 8px;
+}
+
+.register-link {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    cursor: pointer;
+    color: #000000;
+    font-weight: 600;
+        margin: 0;
+}
+.login-options .form-check label{
+    color: #333;
+    font-size: 15px;
+    cursor: pointer;
+}
+.login-card a{
+    text-decoration: none;
+}
+
+/*mobile design*/
+@media screen and (max-width: 576px) {
+.login-card {
+  width: 100%;
+  margin: 50px 0;
+  padding: 26px 24px !important;
+}
+.login-title {
+    font-size: 21px;
+    margin-bottom: 21px;
+}
+.register-text {
+    font-size: 16px;
+    padding: 45px 0 0px;
+    margin-bottom: 8px;
+}
+.register-link {
+    font-size: 15px;
+}
+.login-card input.form-control, .checkout-page input.form-control, .checkout-page select.form-select {
+    height: 45px;
+    padding: 12px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+.checkout-page textarea.form-control{
+    margin-bottom: 10px;
+    padding: 12px;
+    font-size: 13px;
+}
+.forgot-link, .login-options .form-check label{
+    font-size: 12px;text-align: left;
+}
+.checkout-page .row>* {
+   margin-top: 0 !important;
+}
+}

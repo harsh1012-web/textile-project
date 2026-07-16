@@ -1,0 +1,30 @@
+.Breadcrumb{
+    font-family: var(--font-primary); 
+}
+.breadCrumb_main .breadcrumb_desc p{
+    color: #4E4E4E;
+}
+.breadcrumb_title .breadcrumb-item{
+    color: #939393 !important;
+     font-family: var(--font-primary); 
+     text-transform: uppercase;
+}
+.breadcrumb_title .breadcrumb-item a{
+  color: #939393 !important;
+    text-decoration: none;
+     font-family: var(--font-primary); 
+}
+.breadCrumb_main{
+   padding: 50px 0;
+}
+.breadcrumb_title h1{
+     font-size: 35px;
+    color: #000000;
+  padding: 5px 0;
+}
+
+@media screen and (max-width: 576px) {
+  .breadCrumb_main {
+    padding: 50px 0 0;
+}
+}

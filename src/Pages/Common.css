@@ -1,0 +1,59 @@
+.privacy_terms_desc .content_start h3 {
+  color: #3a3a3a;
+  font-size: 18px;
+  font-family: var(--font-primary);
+}
+.privacy_terms_desc .content_start p {
+  font-family: var(--font-primary);
+  color: #3a3a3a;
+  font-size: 16px;
+}
+.t_p_page .breadCrumb_main {
+  padding: 50px 0 20px;
+}
+
+/* thank you paeg css*/
+
+.thankyou-outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    overflow: hidden;
+}
+.thank-pg{
+    text-align: center;
+}
+.thank-pg svg{
+    color: #05a905;
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+.btn-back-home a{
+    padding: 10px 30px;
+    background: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    border: solid 1px transparent;
+    transition: 0.5s all;
+}
+.btn-back-home a:hover{ 
+    background: transparent;
+    color: #000000;
+    border: solid 1px #000000;
+}
+.btn-back-home{
+    padding-top: 20px;
+}
+
+/*media responsive code*/
+
+@media (max-width: 768px) {
+.thankyou-outer {
+        height: auto;
+        overflow: hidden;
+        margin: 50px 0;
+        padding: 0 0 25px;
+}
+
+}

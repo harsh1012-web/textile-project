@@ -1,0 +1,134 @@
+.product_details h3 a{
+  font-size: 17px;
+  font-family: var(--font-heading);
+  color: #1d1d1d;
+  margin-bottom: 5px;
+  text-decoration: none;
+}
+.product_details h3{
+  font-size: 17px;
+  font-family: var(--font-heading);
+  color: #1d1d1d;
+  margin-bottom: 5px;
+  text-decoration: none;
+}
+.product_details {
+  padding: 15px 15px;
+  text-align: center;
+}
+.product_details .stars svg {
+  font-size: 15px;
+}
+.product_details .size {
+  color: #787878;
+  font-size: 15px;
+  padding: 10px 0;
+  font-family: var(--font-primary);
+  margin: 0;
+  line-height: 20px;
+}
+
+.product_price {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.product_price del {
+  color: #c8c8c8;
+  font-size: 16px;
+  font-family: var(--font-primary);
+}
+.product_price p {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 20px;
+  color: #000000;
+}
+.product_img{
+    position: relative;
+}
+.product_img .wishlist_icon{
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    background: #ffffff;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.product_img .wishlist_icon a{
+    color: #000000;
+    font-size: 15px;
+}
+.product_img .wishlist_icon a svg{
+    color: #000000;
+    font-size: 18px;
+}
+.product_img img{
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+        transition: 0.5s;
+}
+.product_slider{
+    position: relative;
+    padding: 12px 0 0;
+}
+.product_details a{
+    text-decoration: none;
+}
+.product_slider .swiper {
+     padding: 0 0 50px 0;
+}
+.product_slider .swiper .swiper-button-prev{
+    position: absolute;
+    bottom: 1%;
+    top: auto;
+    left: 46%;
+    z-index: 1;
+    background: #ffffff;
+    width: 40px;
+    height: 40px;
+    border: solid 1px #000000;
+    border-radius: 50%;
+}
+.swiper-button-prev svg, .swiper-button-next svg{  
+      color: #000;
+    font-size: 6px;
+    width: 8px !important;
+}
+.product_slider .swiper .swiper-button-next{
+    position: absolute;
+    bottom: 1%;
+    top: auto;
+    left:auto;
+    right: 47%;
+    z-index: 1;
+    background: #ffffff;
+    width: 40px;
+    height: 40px;
+    border: solid 1px #000000;
+    border-radius: 50%; 
+}
+.product_img:hover .img1{
+ visibility: hidden;
+  opacity: 0;
+}
+.img2{
+  position: absolute;
+  top: 0;
+  visibility: hidden;
+  opacity: 0;
+  /* z-index: 1; */
+  inset: 0;
+  transition: 0.3s all ease;
+
+}
+.product_img:hover .img2{
+  visibility: visible;
+  opacity: 1;
+}

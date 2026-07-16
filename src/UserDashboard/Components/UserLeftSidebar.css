@@ -1,0 +1,93 @@
+.iner-dashbord-left{
+    width: 100%;
+    padding: 20px;
+}
+.outerrrrr{
+  width: 25%;
+}
+.profile-name img{
+    height: 58px;
+    width: 58px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.profile-name{
+    display: flex;
+    gap: 11px;
+    align-items: center;
+    padding-bottom: 30px;
+}
+.name-mail h4{
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #000000;
+}
+.name-mail p{
+    font-size: 17px;
+    color: #939393;
+    margin: 0;
+}
+.dashbord-list-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dashbord-list-section ul li {
+  border-bottom: 1px solid #E3E3E3;
+}
+
+.dashbord-list-section ul li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+}
+
+.dashbord-list-section ul li.active a {
+  background: #F6F6F6;
+  border-radius: 10px;
+}
+
+.dashbord-list-section ul li a:hover {
+  background: #f5f5f5;
+}
+/* .dashbord-list-section ul li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: black;
+  border-radius: 8px;
+  transition: 0.3s;
+} */
+
+/* Active menu */
+.dashbord-list-section ul li a.active {
+  background: #F6F6F6;
+  color: #000000;
+}
+
+.dashbord-list-section ul li a:hover {
+  background: #f2f2f2;
+}
+
+
+
+.logout-btn a{
+      display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+    color: #FF4C4C;
+}
+.logout-btn{
+     padding-top: 90px;
+}

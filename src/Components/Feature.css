@@ -1,0 +1,22 @@
+.feature_main{
+    display: flex;
+    gap: 15px;
+}
+.feature_outer{
+    border-top:solid 1px #E5E5E5;
+    padding: 50px 0;
+}
+.feature_img{
+    flex: none;
+}
+.feature_desc h5{
+      font-size: 21px;
+    color:#000000;
+    font-family: var(--font-heading);
+}
+.feature_desc p{
+ color: #939393;
+font-size: 15px;
+font-family: var(--font-primary); 
+    margin: 0;
+}
